@@ -39,6 +39,7 @@ All notable changes to me are documented here. The format is based on [Keep a Ch
 ## Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [My LLM Correctness Tool Had Correctness Bugs. Here&#39;s What It Says Now.](https://karankm.com/blog/infer-check-quantization-correctness)
 <!-- BLOG-POST-LIST:END -->
 
 ## Contact
